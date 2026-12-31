@@ -48,7 +48,7 @@
 ## 🔒 Security
 
 - Read the [Bug Bounty Rules](https://github.com/OneKeyHQ/app-monorepo/blob/onekey/docs/BUG_RULES.md) for details on our security policies.
-- Report suspected security vulnerabilities privately to dev@onekey.so.
+- Report suspected security vulnerabilities privately to security@onekey.so.
 - Do not create public issues for suspected vulnerabilities.
 
 As an open-source project, we offer rewards to white hat hackers who disclose vulnerabilities promptly.
